@@ -1,0 +1,58 @@
+[
+  {
+    "title": "Celeste Zodiac Necklace",
+    "category": "Zodiac",
+    "price": "$48",
+    "desc": "Minimal burç madalyonu, günlük stil için zarif bir dokunuş.",
+    "etsy_url": "https://www.etsy.com/listing/1000001"
+  },
+  {
+    "title": "Leo Star Medallion",
+    "category": "Zodiac",
+    "price": "$52",
+    "desc": "Aslan burcu için cesur ama sade bir yorum.",
+    "etsy_url": "https://www.etsy.com/listing/1000002"
+  },
+  {
+    "title": "Luna Medallion Pendant",
+    "category": "Medallions",
+    "price": "$56",
+    "desc": "Ay fazlarından ilham alan sade madalyon.",
+    "etsy_url": "https://www.etsy.com/listing/1000003"
+  },
+  {
+    "title": "Heritage Charm Coin",
+    "category": "Medallions",
+    "price": "$62",
+    "desc": "Vintage ruhunu taşıyan el yapımı coin charm.",
+    "etsy_url": "https://www.etsy.com/listing/1000004"
+  },
+  {
+    "title": "Mint Enamel Heart",
+    "category": "Enamel",
+    "price": "$40",
+    "desc": "Yumuşak mint tonlarında mine kalp kolye.",
+    "etsy_url": "https://www.etsy.com/listing/1000005"
+  },
+  {
+    "title": "Sunset Enamel Drop",
+    "category": "Enamel",
+    "price": "$44",
+    "desc": "Gün batımı renklerinde mine detaylı küpe.",
+    "etsy_url": "https://www.etsy.com/listing/1000006"
+  },
+  {
+    "title": "Stacked Glow Rings",
+    "category": "Rings",
+    "price": "$38",
+    "desc": "Katmanlı kullanım için tasarlanmış minimal yüzük seti.",
+    "etsy_url": "https://www.etsy.com/listing/1000007"
+  },
+  {
+    "title": "Halo Signet Ring",
+    "category": "Rings",
+    "price": "$46",
+    "desc": "Modern signet yüzük, gündelik şıklık için ideal.",
+    "etsy_url": "https://www.etsy.com/listing/1000008"
+  }
+]
