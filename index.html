@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CAWALLE Jewelry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <div class="brand">CAWALLE</div>
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#collections">Collections</a>
+        <a href="#bestsellers">Bestsellers</a>
+        <a href="#about">About</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Menüyü aç">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <div>
+          <p class="eyebrow">Modern & Handmade Jewelry</p>
+          <h1>CAWALLE Jewelry</h1>
+          <p class="hero-subtitle">Zarif, kişisel ve zamansız parçalar. Sevdiklerinize anlamlı bir hediye verin.</p>
+          <a class="primary-btn" href="https://www.etsy.com/shop/CAWALLE" target="_blank" rel="noreferrer">Shop on Etsy</a>
+        </div>
+        <div class="hero-card">
+          <h3>Signature Craft</h3>
+          <p>Minimal tasarımlar, premium malzeme ve kusursuz işçilik.</p>
+          <div class="hero-stats">
+            <div>
+              <span>4.9/5</span>
+              <small>Customer Love</small>
+            </div>
+            <div>
+              <span>Handmade</span>
+              <small>Limited runs</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="collections" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Collections</h2>
+          <p>CAWALLE evrenindeki özenle seçilmiş koleksiyonlar.</p>
+        </div>
+        <div class="collection-grid">
+          <article class="collection-card">
+            <h3>Zodiac</h3>
+            <p>Yıldızların enerjisini taşıyan burç sembolleri.</p>
+          </article>
+          <article class="collection-card">
+            <h3>Medallions</h3>
+            <p>Geçmişten ilham alan zarif madalyonlar.</p>
+          </article>
+          <article class="collection-card">
+            <h3>Enamel</h3>
+            <p>Renkli mine detaylarıyla neşeli dokunuşlar.</p>
+          </article>
+          <article class="collection-card">
+            <h3>Rings</h3>
+            <p>Katmanlamaya uygun minimal yüzükler.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="bestsellers" class="section light">
+      <div class="container">
+        <div class="section-header">
+          <h2>Bestsellers</h2>
+          <p>En sevilen parçaları keşfedin ve Etsy'de hemen sahip olun.</p>
+        </div>
+        <div class="filter-bar">
+          <input id="searchInput" type="search" placeholder="Ürün ara" aria-label="Ürün ara" />
+          <select id="categorySelect" aria-label="Kategori seç">
+            <option value="All">All</option>
+          </select>
+        </div>
+        <div id="productGrid" class="product-grid"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container subscription">
+        <div>
+          <h2>Subscribe</h2>
+          <p>Yeni koleksiyonlar ve özel teklifler için mail listemize katılın.</p>
+        </div>
+        <form class="subscription-form">
+          <input type="email" placeholder="Email adresiniz" aria-label="Email adresiniz" required />
+          <button type="submit">Join</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container about">
+        <div>
+          <h2>About</h2>
+          <p>CAWALLE, el yapımı takıları modern bir estetikle birleştirir. Her parça özel olarak hazırlanır, sevdiklerinize anlamlı bir hediye vermeniz için tasarlanır.</p>
+        </div>
+        <div>
+          <h2>Quality</h2>
+          <p>Uzun ömürlü kullanım için seçilen kaliteli malzemeler, ince işçilik ve dikkatli paketleme ile teslim edilir.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section light">
+      <div class="container">
+        <div class="section-header">
+          <h2>FAQ</h2>
+          <p>Merak edilen soruların kısa cevapları.</p>
+        </div>
+        <div class="faq-grid">
+          <article>
+            <h3>Kargo süresi nedir?</h3>
+            <p>Özenle hazırlanan siparişler 3-7 iş günü içinde kargoya verilir.</p>
+          </article>
+          <article>
+            <h3>İade politikanız nedir?</h3>
+            <p>Ürününüzü 14 gün içinde iade edebilir veya değişim talep edebilirsiniz.</p>
+          </article>
+          <article>
+            <h3>Hediye paketleme var mı?</h3>
+            <p>Evet, tüm ürünler şık hediye paketleriyle gönderilir.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container contact">
+        <div>
+          <h2>Contact</h2>
+          <p>Yeni bir parça ya da özel sipariş için bizimle iletişime geçin.</p>
+          <a class="email-link" href="mailto:hello@cawalle.com">hello@cawalle.com</a>
+        </div>
+        <div class="socials">
+          <a href="https://instagram.com" target="_blank" rel="noreferrer" aria-label="Instagram">
+            <span class="icon">◎</span> Instagram
+          </a>
+          <a href="https://pinterest.com" target="_blank" rel="noreferrer" aria-label="Pinterest">
+            <span class="icon">◉</span> Pinterest
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2024 CAWALLE Jewelry. Crafted with care.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
